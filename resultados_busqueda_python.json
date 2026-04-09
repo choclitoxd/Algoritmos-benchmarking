@@ -1,0 +1,56 @@
+[
+    {
+        "Lenguaje": "Python",
+        "Algoritmo": "Busqueda Binaria",
+        "Tamano": 10000,
+        "Tiempo_ms": 0.007
+    },
+    {
+        "Lenguaje": "Python",
+        "Algoritmo": "Busqueda Ternaria",
+        "Tamano": 10000,
+        "Tiempo_ms": 0.006
+    },
+    {
+        "Lenguaje": "Python",
+        "Algoritmo": "Jump Search",
+        "Tamano": 10000,
+        "Tiempo_ms": 0.0203
+    },
+    {
+        "Lenguaje": "Python",
+        "Algoritmo": "Busqueda Binaria",
+        "Tamano": 100000,
+        "Tiempo_ms": 0.0076
+    },
+    {
+        "Lenguaje": "Python",
+        "Algoritmo": "Busqueda Ternaria",
+        "Tamano": 100000,
+        "Tiempo_ms": 0.0047
+    },
+    {
+        "Lenguaje": "Python",
+        "Algoritmo": "Jump Search",
+        "Tamano": 100000,
+        "Tiempo_ms": 0.0522
+    },
+    {
+        "Lenguaje": "Python",
+        "Algoritmo": "Busqueda Binaria",
+        "Tamano": 1000000,
+        "Tiempo_ms": 0.0107
+    },
+    {
+        "Lenguaje": "Python",
+        "Algoritmo": "Busqueda Ternaria",
+        "Tamano": 1000000,
+        "Tiempo_ms": 0.0119
+    },
+    {
+        "Lenguaje": "Python",
+        "Algoritmo": "Jump Search",
+        "Tamano": 1000000,
+        "Tiempo_ms": 0.2548
+    }
+]

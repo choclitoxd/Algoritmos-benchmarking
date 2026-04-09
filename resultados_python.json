@@ -1,0 +1,86 @@
+[
+    {
+        "Lenguaje": "Python",
+        "Algoritmo": "Shaker Sort",
+        "Tamano": 10000,
+        "Tiempo_ms": 2953.31
+    },
+    {
+        "Lenguaje": "Python",
+        "Algoritmo": "Dual-Pivot QuickSort",
+        "Tamano": 10000,
+        "Tiempo_ms": 8.06
+    },
+    {
+        "Lenguaje": "Python",
+        "Algoritmo": "Heap Sort",
+        "Tamano": 10000,
+        "Tiempo_ms": 22.16
+    },
+    {
+        "Lenguaje": "Python",
+        "Algoritmo": "Merge Sort",
+        "Tamano": 10000,
+        "Tiempo_ms": 20.36
+    },
+    {
+        "Lenguaje": "Python",
+        "Algoritmo": "Radix Sort",
+        "Tamano": 10000,
+        "Tiempo_ms": 17.5
+    },
+    {
+        "Lenguaje": "Python",
+        "Algoritmo": "Shaker Sort",
+        "Tamano": 100000,
+        "Tiempo_ms": 297003.65
+    },
+    {
+        "Lenguaje": "Python",
+        "Algoritmo": "Dual-Pivot QuickSort",
+        "Tamano": 100000,
+        "Tiempo_ms": 103.39
+    },
+    {
+        "Lenguaje": "Python",
+        "Algoritmo": "Heap Sort",
+        "Tamano": 100000,
+        "Tiempo_ms": 298.71
+    },
+    {
+        "Lenguaje": "Python",
+        "Algoritmo": "Merge Sort",
+        "Tamano": 100000,
+        "Tiempo_ms": 256.79
+    },
+    {
+        "Lenguaje": "Python",
+        "Algoritmo": "Radix Sort",
+        "Tamano": 100000,
+        "Tiempo_ms": 183.89
+    },
+    {
+        "Lenguaje": "Python",
+        "Algoritmo": "Dual-Pivot QuickSort",
+        "Tamano": 1000000,
+        "Tiempo_ms": 1321.72
+    },
+    {
+        "Lenguaje": "Python",
+        "Algoritmo": "Heap Sort",
+        "Tamano": 1000000,
+        "Tiempo_ms": 4260.41
+    },
+    {
+        "Lenguaje": "Python",
+        "Algoritmo": "Merge Sort",
+        "Tamano": 1000000,
+        "Tiempo_ms": 3066.42
+    },
+    {
+        "Lenguaje": "Python",
+        "Algoritmo": "Radix Sort",
+        "Tamano": 1000000,
+        "Tiempo_ms": 2983.07
+    }
+]
